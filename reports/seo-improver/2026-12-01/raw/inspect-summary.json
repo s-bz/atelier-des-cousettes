@@ -1,0 +1,570 @@
+[
+  {
+    "url": "https://atelier-des-cousettes.fr/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-28T08:36:05Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/",
+    "userCanonical": "https://atelier-des-cousettes.fr/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/ateliers-reguliers/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-24T16:18:22Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/ateliers-reguliers/",
+    "userCanonical": "https://atelier-des-cousettes.fr/ateliers-reguliers/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-25T04:04:09Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/atelier-stage-ou-seance-quelle-formule/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-17T09:02:17Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/atelier-stage-ou-seance-quelle-formule/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/atelier-stage-ou-seance-quelle-formule/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/choisir-fil-aiguille/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-27T13:37:10Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/choisir-fil-aiguille/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/choisir-fil-aiguille/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/choisir-machine-a-coudre/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-26T17:47:05Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/choisir-machine-a-coudre/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/choisir-machine-a-coudre/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/comment-se-passe-une-seance-de-couture/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-28T01:06:21Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/comment-se-passe-une-seance-de-couture/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/comment-se-passe-une-seance-de-couture/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/comprendre-patrons-couture/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-26T17:22:55Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/comprendre-patrons-couture/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/comprendre-patrons-couture/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/coudre-jupe-elastiquee-premier-vetement/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-12T17:05:10Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/coudre-jupe-elastiquee-premier-vetement/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/coudre-jupe-elastiquee-premier-vetement/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/coudre-ourlet-invisible/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-21T00:27:14Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/coudre-ourlet-invisible/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/coudre-ourlet-invisible/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/coudre-tote-bag/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-30T00:17:07Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/coudre-tote-bag/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/coudre-tote-bag/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/coudre-trousse-fermeture-eclair/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-25T13:38:29Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/coudre-trousse-fermeture-eclair/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/coudre-trousse-fermeture-eclair/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/couture-enfants-ados-revel/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/couture-enfants-projets-faciles/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-22T00:01:39Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/couture-enfants-projets-faciles/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/couture-enfants-projets-faciles/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/couture-ete-accessoires-vacances/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-25T06:30:57Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/couture-ete-accessoires-vacances/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/couture-ete-accessoires-vacances/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/couture-zero-dechet-projets-pratiques/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-25T07:38:48Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/couture-zero-dechet-projets-pratiques/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/couture-zero-dechet-projets-pratiques/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/coutures-de-base/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-20T10:34:22Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/coutures-de-base/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/coutures-de-base/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/debuter-couture-conseils/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-26T21:29:38Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/debuter-couture-conseils/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/debuter-couture-conseils/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/entretenir-machine-a-coudre/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-24T16:08:09Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/entretenir-machine-a-coudre/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/entretenir-machine-a-coudre/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/erreurs-debutant-couture/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/gilet-de-berger-reversible/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-21T22:02:16Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/gilet-de-berger-reversible/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/gilet-de-berger-reversible/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/idees-cadeaux-couture-faits-main/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-19T16:19:29Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/idees-cadeaux-couture-faits-main/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/idees-cadeaux-couture-faits-main/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/offrir-un-stage-de-couture/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-05T19:01:40Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/offrir-un-stage-de-couture/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/offrir-un-stage-de-couture/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/organiser-espace-couture/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/points-couture-main-essentiels/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-23T14:49:45Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/points-couture-main-essentiels/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/points-couture-main-essentiels/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/prendre-ses-mesures/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/rentree-couture-revel-verdalle/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-08-27T10:26:34Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/rentree-couture-revel-verdalle/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/rentree-couture-revel-verdalle/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/retouches-simples-ourlet-bouton-fermeture/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/stages-vacances-toussaint/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-07T22:12:15Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/stages-vacances-toussaint/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/stages-vacances-toussaint/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/surjeteuse-a-quoi-ca-sert/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-23T16:08:21Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/surjeteuse-a-quoi-ca-sert/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/surjeteuse-a-quoi-ca-sert/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/tissus-debutants/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-04T08:16:33Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/tissus-debutants/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/tissus-debutants/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/blog/trousse-couture-indispensables/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-12T20:19:16Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/blog/trousse-couture-indispensables/",
+    "userCanonical": "https://atelier-des-cousettes.fr/blog/trousse-couture-indispensables/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/conditions/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-13T07:46:51Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/conditions/",
+    "userCanonical": "https://atelier-des-cousettes.fr/conditions/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/contact/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-13T02:36:06Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/batir/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/biais/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/boutonniere/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/canette/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/coulisse/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-11T09:59:16Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/coulisse/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/coulisse/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/couture-anglaise/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/couture-rabattue/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/cran-de-montage/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/cranter/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-10T05:39:36Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/cranter/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/cranter/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/decatir/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/droit-fil/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/embu/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/emmanchure/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/empiecement/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/encolure/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-07T20:31:03Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/encolure/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/encolure/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/endroit-contre-endroit/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-11T22:34:31Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/endroit-contre-endroit/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/endroit-contre-endroit/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/entoilage/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-21T00:39:52Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/entoilage/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/entoilage/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/fronces/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/griffes-d-entrainement/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/jersey/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/laize/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-29T20:05:24Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/laize/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/laize/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/lisiere/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/marge-de-couture/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/molleton/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/ourlet/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/parementure/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/passepoil/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/patronage/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/pied-de-biche/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/pince/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/point-d-arret/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/point-de-chainette/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/point-invisible/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-13T08:31:36Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/point-invisible/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/point-invisible/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/point-zigzag/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/popeline/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/recouvreuse/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-09-23T00:16:08Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/recouvreuse/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/recouvreuse/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/surfilage/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/surpiqure/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/tension-du-fil/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/glossaire/thermocollant/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-01T09:22:03Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/glossaire/thermocollant/",
+    "userCanonical": "https://atelier-des-cousettes.fr/glossaire/thermocollant/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/la-couturiere/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-20T04:21:38Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/la-couturiere/",
+    "userCanonical": "https://atelier-des-cousettes.fr/la-couturiere/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/mes-creations/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-25T17:51:54Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/mes-creations/",
+    "userCanonical": "https://atelier-des-cousettes.fr/mes-creations/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/seances-sans-engagement/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-22T22:32:31Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/seances-sans-engagement/",
+    "userCanonical": "https://atelier-des-cousettes.fr/seances-sans-engagement/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/stages-thematiques/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-04T10:42:20Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/",
+    "userCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/stages-thematiques/initiation-machine-a-coudre/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-05T21:43:40Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/initiation-machine-a-coudre/",
+    "userCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/initiation-machine-a-coudre/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/stages-thematiques/stage-banane/",
+    "state": "URL is unknown to Google",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/stages-thematiques/stage-gilet-de-berger-reversible/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-10-08T04:16:43Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/stage-gilet-de-berger-reversible/",
+    "userCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/stage-gilet-de-berger-reversible/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/stages-thematiques/stage-patronage-de-jupe/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/stages-thematiques/stage-sac-et-tote-bag/",
+    "state": "Discovered - currently not indexed",
+    "verdict": "NEUTRAL"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/stages-thematiques/stage-surjeteuse/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-14T09:45:01Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/stage-surjeteuse/",
+    "userCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/stage-surjeteuse/"
+  },
+  {
+    "url": "https://atelier-des-cousettes.fr/stages-thematiques/stage-trousse/",
+    "state": "Submitted and indexed",
+    "lastCrawl": "2026-11-05T19:26:48Z",
+    "verdict": "PASS",
+    "googleCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/stage-trousse/",
+    "userCanonical": "https://atelier-des-cousettes.fr/stages-thematiques/stage-trousse/"
+  }
+]
