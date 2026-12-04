@@ -23,7 +23,7 @@
     "@astrojs/markdoc": "^2.0.0",
     "@astrojs/react": "^7.0.0",
     "@astrojs/sitemap": "^3.7.2",
-    "@astrojs/vercel": "^11.0.0",
+    "@astrojs/vercel": "^12.0.0",
     "@fontsource-variable/manrope": "^5.2.8",
     "@fontsource-variable/playfair-display": "^5.2.8",
     "@keystatic/astro": "^6.0.0",
