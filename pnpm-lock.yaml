@@ -213,8 +213,8 @@ importers:
         specifier: ^0.6.0
         version: 0.6.10(@keystar/ui@0.10.1(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)
       '@markdoc/markdoc':
-        specifier: ^0.5.7
-        version: 0.5.14(@types/react@19.3.3)(react@19.3.1)
+        specifier: ^0.6.0
+        version: 0.6.0(@types/react@19.3.3)(react@19.3.1)
       '@supabase/ssr':
         specifier: ^0.12.3
         version: 0.12.7(@supabase/supabase-js@2.119.2)
@@ -990,6 +990,16 @@ packages:
 
   '@markdoc/markdoc@0.5.14':
     resolution: {integrity: sha512-3t0YGkTW+ZecVcJgX/5/RLYC6ufpBOW7W/D2OG6M5ctBYbiGQeZ3VCp5dle7T3ptHdKv5QBOg0742OBZOrRUIg==}
+    engines: {node: '>=14.7.0'}
+    peerDependencies:
+      '@types/react': '*'
+      react: '*'
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  '@markdoc/markdoc@0.6.0':
+    resolution: {integrity: sha512-NdH9HnuC3aOSYTPjVnjGVbFsFPU0mvQTOZYW8zTZ4M1RWYgRoa1pOEWvSL7+FtITJ+9YB46VyOaCDKmhNjuBmQ==}
     engines: {node: '>=14.7.0'}
     peerDependencies:
       '@types/react': '*'
@@ -4111,6 +4121,12 @@ snapshots:
       react: 19.3.1
 
   '@markdoc/markdoc@0.5.14(@types/react@19.3.3)(react@19.3.1)':
+    dependencies:
+      '@types/react': 19.3.3
+    optionalDependencies:
+      react: 19.3.1
+
+  '@markdoc/markdoc@0.6.0(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@types/react': 19.3.3
     optionalDependencies:
