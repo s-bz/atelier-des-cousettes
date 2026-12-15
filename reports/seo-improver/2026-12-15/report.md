@@ -2,7 +2,7 @@
 
 Property `sc-domain:atelier-des-cousettes.fr` · GSC query snapshot: current window `startDate=2026-11-15`/`endDate=2026-12-12` (GSC's data lag means 2026-12-12 was the freshest date available) · comparison baseline: the previous run's own recorded positions (`reports/seo-improver/2026-12-01/report.md` and `rankings.csv`, pulled on 2026-12-01 for the Nov 1–28 window). **DataForSEO was unavailable all run again** (see §6, third consecutive run) — no live SERP checks, no GBP/competitor tracking, no content-gap mining.
 
-**Pull request:** (added once opened — see end of run)
+**Pull request:** https://github.com/s-bz/atelier-des-cousettes/pull/305
 
 ## 1. Executive summary
 
