@@ -1,0 +1,16 @@
+{
+  "siteEntry": [
+    {
+      "siteUrl": "sc-domain:couture-tarn.fr",
+      "permissionLevel": "siteRestrictedUser"
+    },
+    {
+      "siteUrl": "sc-domain:atelier-des-cousettes.fr",
+      "permissionLevel": "siteRestrictedUser"
+    },
+    {
+      "siteUrl": "https://www.communautecathohk.com/",
+      "permissionLevel": "siteRestrictedUser"
+    }
+  ]
+}
