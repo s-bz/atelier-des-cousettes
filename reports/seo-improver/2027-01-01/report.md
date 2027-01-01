@@ -2,7 +2,7 @@
 
 Property `sc-domain:atelier-des-cousettes.fr` · GSC query snapshot: current window `startDate=2026-12-02`/`endDate=2026-12-30` (GSC's ~2-day lag means 2026-12-30 was the freshest date available) · comparison baseline: the previous run's own recorded positions (`reports/seo-improver/2026-12-15/report.md` and `rankings.csv`, pulled on 2026-12-15 for the Nov 15–Dec 12 window). **DataForSEO's balance check succeeded for the first time in four runs, but every paid call still returns `40200 Payment Required`** — the account is still effectively dark (see §6). No live SERP checks, no GBP/competitor tracking, no content-gap mining, for the fourth consecutive run.
 
-**Pull request:** (opened after this report is pushed — see bottom of this section once the branch is pushed)
+**Pull request:** https://github.com/s-bz/atelier-des-cousettes/pull/310
 
 ## 1. Executive summary
 
